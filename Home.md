@@ -1,1 +1,2 @@
-Welcome to the SQLLangCreateTooling wiki!
+
+![外观设计](https://github.com/YamazakyLau/SQLLangCreateTooling/blob/master/view.png)
